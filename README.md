@@ -1,4 +1,8 @@
-# OptionTab
+<p align="center">
+  <img src="Resources/AppIcon.iconset/icon_128x128.png" alt="OptionTab app icon" width="96">
+</p>
+
+<h1 align="center">OptionTab</h1>
 
 OptionTab is a macOS window switcher. Hold Option and press Tab to browse
 recently used windows, then release the modifier or click a window to switch to
